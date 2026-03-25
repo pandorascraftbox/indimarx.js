@@ -1,0 +1,33 @@
+{
+  "name": "indimarxjs-monorepo",
+  "private": true,
+  "type": "module",
+  "version": "0.0.1-alpha.0",
+  "description": "Aik3n InDiMarx.js monorepo for programmatic Adobe IDML generation",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/aik3n/indimarxjs.git"
+  },
+  "workspaces": [
+    "packages/*",
+    "apps/*"
+  ],
+  "scripts": {
+    "build": "npm run build --workspace @aik3n/indimarx-contracts && npm run build --workspace @aik3n/indimarx && npm run build --workspace @aik3n/indimarx-playground && npm run build --workspace @aik3n/indimarx-showcase",
+    "lint": "eslint .",
+    "format:check": "prettier --check .",
+    "release:check": "npm run typecheck && npm run build && npm run test",
+    "test": "npm run test --workspace @aik3n/indimarx",
+    "typecheck": "npm run typecheck --workspace @aik3n/indimarx-contracts && npm run typecheck --workspace @aik3n/indimarx && npm run typecheck --workspace @aik3n/indimarx-playground && npm run typecheck --workspace @aik3n/indimarx-showcase"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.23.0",
+    "eslint": "^9.23.0",
+    "prettier": "^3.5.3",
+    "typescript-eslint": "^8.28.0"
+  }
+}

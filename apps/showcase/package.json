@@ -1,0 +1,19 @@
+{
+  "name": "@aik3n/indimarx-showcase",
+  "version": "0.0.1-alpha.0",
+  "private": true,
+  "type": "module",
+  "description": "Enterprise-facing showcase app for Aik3n InDiMarx.js",
+  "scripts": {
+    "build": "tsup --config tsup.config.ts && node ./scripts/generate-showcase.mjs",
+    "serve": "node ./scripts/serve.mjs",
+    "typecheck": "tsc --noEmit -p tsconfig.json"
+  },
+  "dependencies": {
+    "@aik3n/indimarx": "0.0.1-alpha.0"
+  },
+  "devDependencies": {
+    "tsup": "^8.5.0",
+    "typescript": "^5.8.2"
+  }
+}
