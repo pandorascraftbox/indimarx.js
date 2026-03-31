@@ -184,8 +184,8 @@ The project is prepared for `0.0.1-alpha.0`.
   - `@aik3n/indimarx-contracts`
 - Alpha publish metadata is defined via `publishConfig.tag = "alpha"`
 - CI runs `typecheck`, `build`, and `test` on pushes and pull requests
-- Changelog is tracked in [CHANGELOG.md](/Users/pandora/Desktop/Lewald/Kalender/Konfigurator/MainCode/CHANGELOG.md)
-- Contribution and project policy docs live in [CONTRIBUTING.md](/Users/pandora/Desktop/Lewald/Kalender/Konfigurator/MainCode/CONTRIBUTING.md), [SECURITY.md](/Users/pandora/Desktop/Lewald/Kalender/Konfigurator/MainCode/SECURITY.md), and [CODEOWNERS](/Users/pandora/Desktop/Lewald/Kalender/Konfigurator/MainCode/CODEOWNERS)
+- Changelog is tracked in CHANGELOG.md
+- Contribution and project policy docs live in CONTRIBUTING.md, and CODEOWNERS
 
 ## Current Scope
 
